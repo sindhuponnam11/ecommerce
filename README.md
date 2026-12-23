@@ -1,13 +1,35 @@
 # Flipkart Product Analytics & Business Intelligence
 
-## 1. Project Overview
+## Project Setup Instructions
 
-In this project, I worked with Flipkart product data to understand how products perform in an e-commerce business.
+1. Clone or download this GitHub repository.
+2. Open the project folder in VS Code or Jupyter Notebook.
+3. Install Python on your system.
+4. Install the required Python libraries.
+5. Open the notebooks and run the cells step by step.
+6. Make sure MySQL is installed and configured before running the SQL queries.
+7. Open the Power BI file to view the dashboards.
 
-I used Python and Pandas to explore the data, handle missing values, clean the datasets, and perform data analysis.
+## Database Configuration
 
-After cleaning the data, I used MySQL to store the data and write SQL queries to find useful information about products, categories, brands, discounts, ratings, and sellers.
+This project uses MySQL to store and manage the cleaned Flipkart datasets.
 
-Finally, I created interactive dashboards using Power BI to present the analysis in a simple and understandable way.
+**Database Name:** `flipkart_db`
 
-Through this project, I learned how raw data can be cleaned, analyzed, and converted into useful business insights.
+The database contains the following tables:
+
+- `products`
+- `category_catalog`
+- `seller_performance`
+
+## Required Libraries
+
+This project uses the following Python library:
+
+- **Pandas:** Used for data cleaning, data manipulation, and exploratory data analysis.
+
+### Installation
+
+Install Pandas using:
+
+pip install pandas
